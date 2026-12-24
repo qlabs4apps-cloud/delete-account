@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — PalmPulse</title>
+  <style>
+    :root {
+      --bg: #062d20;
+      --card: #0c4731;
+      --border: rgba(123, 224, 176, 0.25);
+      --text: #f5fff9;
+      --muted: #c5e0d2;
+      --accent: #a3ff12;
+      --mint: #7be0b0;
+      --danger: #ff8a80;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #062d20 0%, #041d15 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: rgba(12, 71, 49, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      color: var(--mint);
+      font-size: 1.15rem;
+      margin: 26px 0 8px;
+    }
+    p, li { color: var(--text); font-size: 0.97rem; }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .pill {
+      display: inline-block;
+      background: rgba(163, 255, 18, 0.16);
+      color: var(--accent);
+      border: 1px solid rgba(163, 255, 18, 0.35);
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      background: var(--accent);
+      color: #062d20;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 0.95rem;
+    }
+    .card {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(6, 45, 32, 0.65);
+      border: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--mint);
+      font-weight: 600;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 22px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="pill">PalmPulse · Account Deletion</span>
+    <h1>Request Account &amp; Data Deletion</h1>
+    <div class="meta">
+      App: <strong>PalmPulse</strong> &nbsp;·&nbsp; Package: <code>com.aistudio.palmpulse.krmxvp</code> &nbsp;·&nbsp; Developer Contact: <a href="mailto:qlabs4apps@gmail.com">qlabs4apps@gmail.com</a>
+    </div>
+
+    <p>
+      You can permanently delete your PalmPulse Cloud Sync account and all associated plantation records at any time.
+      If you only used PalmPulse offline without signing in with Google, no cloud account was created and all data stays solely on your device.
+    </p>
+
+    <h2>How to Delete Your Cloud Account</h2>
+    <div class="card">
+      <p><strong>Option 1 — Directly in the PalmPulse app (fastest):</strong></p>
+      <ol>
+        <li>Open PalmPulse while signed in with Google.</li>
+        <li>Tap the top-right <strong>Menu (Settings)</strong> button.</li>
+        <li>Under <strong>Preferences</strong>, tap <strong>Delete Account &amp; Cloud Data</strong> and confirm <strong>Delete Permanently</strong>.</li>
+      </ol>
+      <p>All synced Firestore plantation records and your Firebase Authentication account are deleted immediately.</p>
+    </div>
+    <div class="card">
+      <p><strong>Option 2 — Request deletion by email:</strong></p>
+      <ol>
+        <li>Click the button below or email <a href="mailto:qlabs4apps@gmail.com">qlabs4apps@gmail.com</a> from the <strong>Google account email address</strong> used in PalmPulse.</li>
+        <li>Use the subject line: <strong>PalmPulse Account Deletion Request</strong>.</li>
+        <li>Include the Google email address linked to your PalmPulse Cloud Sync account and state whether you want your account and all synced cloud data permanently deleted.</li>
+      </ol>
+      <a class="btn" href="mailto:qlabs4apps@gmail.com?subject=PalmPulse%20Account%20Deletion%20Request&body=Hello%20PalmPulse%20Support%2C%0A%0APlease%20permanently%20delete%20my%20PalmPulse%20account%20and%20all%20associated%20cloud%20data.%0A%0AGoogle%20Account%20Email%3A%20%5BEnter%20your%20email%20here%5D%0A%0AThank%20you.">
+        Send Deletion Request Email
+      </a>
+    </div>
+
+    <h2>Delete Local On-Device Data Anytime</h2>
+    <ul>
+      <li><strong>Individual records:</strong> Open PalmPulse and delete any plot, harvest log, expense, or task directly in the app.</li>
+      <li><strong>All local data:</strong> Go to Android <strong>Settings &rarr; Apps &rarr; PalmPulse &rarr; Storage &rarr; Clear Storage</strong>, or uninstall the app.</li>
+      <li><strong>Exported reports:</strong> Any Excel (<code>.xlsx</code>) files you exported or shared are saved in the folder or app you selected and can be deleted there.</li>
+    </ul>
+
+    <h2>What Data Is Deleted vs. Retained</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Action Upon Deletion</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google Sign-In Account &amp; Profile (Name, Email, Firebase User ID)</td>
+          <td>Permanently deleted from Firebase Authentication.</td>
+        </tr>
+        <tr>
+          <td>Plantation Plots, FFB Harvest Logs, Maintenance Tasks &amp; Expense Records</td>
+          <td>Permanently deleted from Firebase Cloud Firestore under your user ID.</td>
+        </tr>
+        <tr>
+          <td>Local App Data &amp; Preferences</td>
+          <td>Deleted immediately when you clear app storage or uninstall PalmPulse.</td>
+        </tr>
+        <tr>
+          <td>Support Emails / Security Logs</td>
+          <td>Your deletion request email may be retained only as needed to confirm completion or comply with legal obligations, then deleted within 30 days.</td>
+        </tr>
+        <tr>
+          <td>Third-Party Ad Data (Google AdMob)</td>
+          <td>Managed directly under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. You can reset or delete your Android Advertising ID in device <strong>Settings &rarr; Privacy &rarr; Ads</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Processing Time</h2>
+    <p>
+      We verify and process cloud account deletion requests within <strong>7 business days</strong> (and no later than 30 days) and send a confirmation email once permanent deletion is complete.
+      Deleted cloud data cannot be recovered.
+    </p>
+
+    <div class="card">
+      <strong>Need help?</strong><br />
+      Email: <a href="mailto:qlabs4apps@gmail.com">qlabs4apps@gmail.com</a><br />
+      Privacy Policy: <a href="privacy-policy.html">View PalmPulse Privacy Policy</a>
+    </div>
+  </main>
+  <footer>&copy; 2026 PalmPulse. All rights reserved.</footer>
+</body>
+</html>
